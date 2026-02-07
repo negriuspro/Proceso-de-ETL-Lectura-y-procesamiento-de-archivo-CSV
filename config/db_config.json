@@ -1,0 +1,5 @@
+{
+    "server": "ANGEL\\SQLEXPRESS01",
+    "database": "VentasAnaliticas",
+    "driver": "ODBC Driver 17 for SQL Server"
+}

@@ -1,0 +1,9 @@
+{
+    "data_folder": "Data",
+    "files": {
+        "customers": "customers.csv",
+        "products": "products.csv",
+        "orders": "orders.csv",
+        "order_details": "order_details.csv"
+    }
+}

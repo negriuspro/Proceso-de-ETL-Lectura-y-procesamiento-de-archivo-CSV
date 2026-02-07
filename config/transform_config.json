@@ -1,0 +1,90 @@
+{
+    "fuente": {
+        "id": 1
+    },
+    "datasets": {
+        "customers": "customers",
+        "products": "products",
+        "orders": "orders",
+        "order_details": "order_details"
+    },
+    "products": {
+        "rename": {
+            "ProductID": "ProductoID",
+            "ProductName": "Nombre",
+            "Category": "Categoria",
+            "Price": "Precio",
+            "Stock": "Stock"
+        },
+        "columns": [
+            "ProductoID",
+            "Nombre",
+            "Categoria",
+            "Precio",
+            "Stock",
+            "FuenteID"
+        ]
+    },
+    "customers": {
+        "rename": {
+            "CustomerID": "ClienteID",
+            "FirstName": "Nombre",
+            "LastName": "Apellido",
+            "Email": "Email",
+            "Phone": "Telefono",
+            "City": "Ciudad",
+            "Country": "Pais"
+        },
+        "columns": [
+            "ClienteID",
+            "Nombre",
+            "Apellido",
+            "Email",
+            "Telefono",
+            "Ciudad",
+            "Pais",
+            "FechaRegistro",
+            "FuenteID"
+        ]
+    },
+    "orders": {
+        "rename": {
+            "OrderID": "FacturaID",
+            "CustomerID": "ClienteID",
+            "OrderDate": "FechaFactura",
+            "Status": "Estado"
+        },
+        "columns": [
+            "FacturaID",
+            "ClienteID",
+            "FechaFactura",
+            "Estado",
+            "Total"
+        ]
+    },
+    "ventas": {
+        "rename": {
+            "OrderID": "FacturaID",
+            "ProductID": "ProductoID",
+            "Quantity": "Cantidad"
+        },
+        "columns": [
+            "FacturaID",
+            "ProductoID",
+            "Cantidad",
+            "PrecioUnitario"
+        ]
+    },
+    "relations": {
+        "order_fk": "OrderID",
+        "order_product_fk": "ProductID"
+    },
+    "keys": {
+        "customer_pk": "ClienteID",
+        "product_pk": "ProductoID",
+        "order_pk": "FacturaID",
+        "customer_fk": "ClienteID",
+        "product_fk": "ProductoID",
+        "order_fk": "FacturaID"
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "cleanup_order": [
+        "Ventas",
+        "Facturas",
+        "Productos",
+        "Clientes"
+    ],
+    "loads": {
+        "customers": "Clientes",
+        "products": "Productos",
+        "orders": "Facturas",
+        "ventas": "Ventas"
+    }
+}
